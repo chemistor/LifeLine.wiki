@@ -4,4 +4,4 @@ The mobile web provides us with a unique opportunity to monitor and mentor an in
 
 An ideal solution would help to ensure compliance with the terms and conditions of probation or parole, ensure that offender basic needs are met upon release, maintain health & sobriety, & **connect with a positive support network**.  
 
-This framework enables churches or other organizations to **connect** with recently released offenders.  Offenders would be participants in the process and help make decisions about their goals during the **clarity of mind and thought** that occurs immediately prior to or immediately upon release and before they have had a chance to be tempted by the old thorns in their side that inevitably return with freedom.
+This framework enables churches or other organizations to **connect** with recently released offenders.  Offenders are partners in the process and help make decisions about their goals during the **clarity of mind and thought** that occurs immediately prior to or immediately upon release and before they have had a chance to be tempted by the old thorns in their side that inevitably return with freedom.
